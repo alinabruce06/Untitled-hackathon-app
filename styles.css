@@ -4,5 +4,27 @@
   --button: #6B8466;
   --tan: #F0E0D5;
   --mint-green: #E2ECE3;
+  --shadow: #00000025;
   --main-font: "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: black;
+}
+
+.smartphone {
+  position: relative;
+  width: 393px;
+  height: 852px;
+  margin: auto;
+  border: 16px solid #58585B;
+  border-top-width: 60px;
+  border-bottom-width: 60px;
+  border-radius: 36px;
+}
+
+.content {
+  width: 393px;
+  height: 852px;
+  background: var(--background);
 }
