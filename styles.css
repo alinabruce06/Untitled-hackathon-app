@@ -1,15 +1,16 @@
+/* borders for box model purposes */
+* {
+  border: 1px solid red;
+}
+
 :root {
-  --background: #FBF4ED;
+  --background: #F0E0D5;
   --stroke: #25393A;
   --button: #6B8466;
-  --tan: #F0E0D5;
+  --beige: #FBF4ED;
   --mint-green: #E2ECE3;
   --shadow: #00000025;
   --main-font: "Segoe UI", sans-serif;
-}
-
-body {
-  background-color: black;
 }
 
 .smartphone {
@@ -23,8 +24,93 @@ body {
   border-radius: 36px;
 }
 
+body {
+  background-color: black;
+  font-family: var(--main-font);
+  color: var(--stroke);
+}
+
 .content {
-  width: 393px;
-  height: 852px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width:343px;
+  height: 802px;
+  padding: 25px;
   background: var(--background);
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+p {
+  font-size: 16px;
+}
+
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap:8px;
+  background-color: var(--button);
+  border-radius: 8px;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 200px;
+  font-weight: bold;
+}
+
+input {
+  background-color: var(--beige);
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+}
+
+#login-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  height: 100%;
+}
+
+.login-frame {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+#login-code-role {
+  text-decoration: underline;
+}
+
+.code-cell {
+  background-color: var(--beige);
+  padding: 8px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 32px;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+  background-color: var(--beige);
+  border-radius: 8px;
+  padding: 12px
 }
