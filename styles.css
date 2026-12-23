@@ -39,6 +39,7 @@ body {
   width:343px;
   height: 802px;
   padding: 25px;
+  gap: 16px;
   background: var(--background);
 }
 /* Complete */
@@ -101,12 +102,13 @@ input {
   align-items: center;
 }
 
-#login-main-content {
+#center-main-content {
   display: flex;
-  align-items: center;
+  flex-direction: column;
   justify-content: center;
   text-align: center;
   height: 100%;
+  gap: 16px;
 }
 
 .login-frame {
@@ -136,4 +138,60 @@ footer {
   background-color: var(--beige);
   border-radius: 8px;
   padding: 12px
+}
+
+.home-frame {
+  text-align: left;
+  padding: 25px;
+}
+
+#home-cta-frame {
+  background-color: var(--beige);
+  border-radius: 8px;
+  box-shadow: 0 4px 6px var(--shadow);
+}
+
+#home-cooldown-frame {
+  background-color: var(--mint-green);
+  border-radius: 8px;
+  box-shadow: 0 4px 6px var(--shadow);
+}
+
+#active-cooldown-frame {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#countdown-timer-text {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+/* Menubar styles */
+#menubar {
+  border-radius: 8px;
+  background-color: var(--beige);
+  padding: 12px;
+}
+
+.menuitem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  color: var(--stroke);
+  font-weight: normal;
+  background: none;
+  border: 1px solid black;
+  width: fit-content;
+}
+
+.menuitem img {
+  width:25px;
+}
+
+.menuitem[aria-selected="true"] {
+  background-color: var(--mint-green);
 }
