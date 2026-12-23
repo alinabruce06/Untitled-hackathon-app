@@ -9,20 +9,20 @@
     <script src="app.js"></script>
   </head>
   
-  <body class="smartphone">
-    <div class="content">
+  <body id="smartphone">
+    <div id="content">
         <header>
           <img src="Assets/logo.png" alt="Open Sands Logo">
         </header>
 
 
-        <main id="login-main">
+        <main id="login-main-content">
 
           <!--<div class="login-frame">
             <h1>Login</h1>
-            <button>Student</button>
-            <button>Parent</button>
-            <p id="login-code-role">I already have a code.</p>
+            <button id="login-student">Student</button>
+            <button id="login-parent">Parent</button>
+            <p id="login-code" role="button">I already have a code.</p>
           </div>
         
 
@@ -36,22 +36,23 @@
               <p class="code-cell">0</p>
               <p class="code-cell">0</p>
             </div>
-            <button>Connect</button>
-            <button>Connect Later<img src="Assets/arrow.png" alt="Arrow" width="20px"></button>
+            <button id="connect-now">Connect Now</button>
+            <button id="connect-later">Connect Later<img src="Assets/arrow.png" alt="Arrow" width="20px"></button>
           </div>
           -->
 
           <div class="login-frame">
             <h1>Enter a Code</h1>
-            <input type="text" maxlength="6">
-            <button>Connect</button>
+            <input id="login-code-input" type="text" maxlength="6">
+            <!--Should this id/class be the same as the other connect-now?-->
+            <button>Connect Now</button>
           </div>
 
         </main>
 
 
         <footer>
-          <p>Welcome. Directions will appear here.</p>
+          <p id="tip-footer">Welcome. Directions will appear here.</p>
         </footer>
     </div>
   </body>

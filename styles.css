@@ -2,7 +2,7 @@
 * {
   border: 1px solid red;
 }
-
+/* Global variables */
 :root {
   --background: #F0E0D5;
   --stroke: #25393A;
@@ -13,7 +13,8 @@
   --main-font: "Segoe UI", sans-serif;
 }
 
-.smartphone {
+/* Smartphone container */
+#smartphone {
   position: relative;
   width: 393px;
   height: 852px;
@@ -26,11 +27,12 @@
 
 body {
   background-color: black;
+  /* Body styles */
   font-family: var(--main-font);
   color: var(--stroke);
 }
 
-.content {
+#content {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -39,6 +41,7 @@ body {
   padding: 25px;
   background: var(--background);
 }
+/* Complete */
 
 h1 {
   font-size: 32px;
@@ -70,6 +73,26 @@ input {
   padding: 12px;
 }
 
+
+/* App header styles */
+#app-header {
+  display: grid;
+  grid-template-columns: 1fr 5fr;
+  width: 100%;
+  gap: 8px;
+  align-items: center;
+}
+
+#app-header #header-logo {
+  justify-self: first baseline;
+  width: 225px;
+}
+
+#app-header #header-menu {
+  width: 35px;
+}
+/* Complete */
+
 .row {
   display: flex;
   flex-direction: row;
@@ -78,7 +101,7 @@ input {
   align-items: center;
 }
 
-#login-main {
+#login-main-content {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -93,7 +116,7 @@ input {
   gap: 16px;
 }
 
-#login-code-role {
+#login-code {
   text-decoration: underline;
 }
 
